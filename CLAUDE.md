@@ -115,3 +115,9 @@ Animation utilities are in `src/animation/` for consistent motion design across 
 - Stories are located in `src/stories/`
 - Storybook is configured with accessibility addon (@storybook/addon-a11y)
 - Create stories for new reusable components
+
+## Git Conventions
+
+**Commit messages:**
+- Do NOT include "Co-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>" in commit messages
+- Write clear, descriptive commit messages that explain what changed and why
